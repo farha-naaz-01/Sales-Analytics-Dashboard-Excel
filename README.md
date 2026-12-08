@@ -1,5 +1,4 @@
-# Excel Sales Dashboard
-
+# Sales-Analytics-Dashboard-Excel
 An interactive Excel Sales Dashboard built using Pivot Tables, Slicers and Charts to analyze Revenue, Profit, Regions and Sales Channels.
 
 ## 📊 Dashboard Preview
